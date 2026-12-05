@@ -54,12 +54,11 @@ This repository contains the **bilingual showcase website and public-facing visu
 
 ## 当前版本 / Current Release
 
-**V3.1.6.2「宝物升华、人物招募与学院」 / Artifact Ascension, Recruitment & Academy (2026-11-18)**
+**V3.1.6.5「宝物库与精钢军械」 / Treasury & Refined Steel**
 
-- 宝物定型保留原类型，五连与十连不再招募已故候选，圣泉学院把奖励所需的属性和门槛标得更清楚。
-- Reforged artifacts keep their original type, five- and ten-draw recruitment skips deceased candidates, and Academy progress displays its stat requirements more clearly.
-- [本版公告 / Release notes](versions/3.1.6.2.md) · [静态页面 / Player page](versions/3.1.6.2.html) · [版本目录 / Version history](versions/index.html)
-- [V3.1.6.1 龙角公告与八张实机图 / Spring Dragon archive and gallery](versions/3.1.6.1.html)。首页只展示最新两版，早期公告保留在版本目录。
+- 这一页收录 3.1.6.5 的宝物库更新，以及开发分支上的抽取提示与精钢军械补充改动。
+- These notes cover the V3.1.6.5 Treasury changes and the development follow-up for draw previews and refined-steel inspections.
+- [本版公告 / Release notes](versions/3.1.6.5.md) · [静态页面 / Player page](versions/3.1.6.5.html) · [Steam 工坊更新日志 / Workshop Change Notes](https://steamcommunity.com/sharedfiles/filedetails/changelog/3381939779)
 
 **Important:** The GitHub repository stores source files and public assets. Updating GitHub does **not** automatically publish changes to the Muse-hosted live site.
 
@@ -98,7 +97,7 @@ Large artwork and CK3 PNG references load from GitHub. The Muse single-file guid
 
 **图标回审 / Icon audit:** [色彩图例、虔诚变体与 UI 扁平图标](topics/resources.html) · [静态检查](topics/verify-wiki.mjs)。
 
-**玩家版更新日志 / Player-readable releases:** [独立版本目录](versions/index.html) · [V3.1.6.2 宝物升华、人物招募与学院](versions/3.1.6.2.html) · [V3.1.6.1 泉水之龙](versions/3.1.6.1.html) · [V3.1.6 余烬不熄](versions/3.1.6.html)。
+**玩家版更新日志 / Player-readable releases:** [独立版本目录](versions/index.html) · [V3.1.6.5 宝物库与精钢军械](versions/3.1.6.5.html) · [V3.1.6.3 CK3 1.21 适配与宝物熔炉修复](versions/3.1.6.3.html) · [V3.1.6.2 宝物升华、人物招募与学院](versions/3.1.6.2.html) · [V3.1.6.1 泉水之龙](versions/3.1.6.1.html) · [V3.1.6 余烬不熄](versions/3.1.6.html)。
 
 
 **Muse 单文件发布 / Single-file publishing:** [发布约定与回归清单](MUSE_SINGLE_HTML.md) · [静态校验脚本](scripts/verify-muse-single-html.mjs)。

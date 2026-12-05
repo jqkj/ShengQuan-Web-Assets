@@ -1,8 +1,18 @@
 {
   "schema": 1,
-  "current": "3.1.6.3",
+  "current": "3.1.6.5",
   "ordering": "newest-first",
   "entries": [
+    {
+      "version": "3.1.6.5",
+      "date": "2026-12-05",
+      "date_type": "site-entry",
+      "id": "v3165",
+      "title_zh": "宝物库与精钢军械",
+      "title_en": "Treasury & Refined Steel",
+      "document": "versions/3.1.6.5.md",
+      "page": "versions/3.1.6.5.html"
+    },
     {
       "version": "3.1.6.3",
       "date": "2026-11-19",
