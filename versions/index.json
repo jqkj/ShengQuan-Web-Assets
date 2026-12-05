@@ -1,15 +1,25 @@
 {
   "schema": 1,
-  "current": "3.1.6.5",
+  "current": "3.1.6.6",
   "ordering": "newest-first",
   "entries": [
+    {
+      "version": "3.1.6.6",
+      "date": "2026-12-05",
+      "date_type": "site-entry",
+      "id": "v3166",
+      "title_zh": "宝物库与精钢军械",
+      "title_en": "Treasury & Refined Steel",
+      "document": "versions/3.1.6.6.md",
+      "page": "versions/3.1.6.6.html"
+    },
     {
       "version": "3.1.6.5",
       "date": "2026-12-05",
       "date_type": "site-entry",
       "id": "v3165",
-      "title_zh": "宝物库与精钢军械",
-      "title_en": "Treasury & Refined Steel",
+      "title_zh": "宝物库与犹太借债券",
+      "title_en": "Treasury & Jewish Bond",
       "document": "versions/3.1.6.5.md",
       "page": "versions/3.1.6.5.html"
     },
