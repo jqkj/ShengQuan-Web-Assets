@@ -26,7 +26,11 @@ This repository is the public, bilingual **Sacred Spring / 圣泉传说** showca
 
 ## Minimal validation before proposing a merge
 
-1. Run `node scripts/verify-muse-single-html.mjs` and `node topics/verify-wiki.mjs`.
+1. Run the exact offline validation commands executed by `.github/workflows/ci.yml` (Node 22):
+   ```bash
+   node scripts/verify-muse-single-html.mjs
+   node topics/verify-wiki.mjs
+   ```
 2. Recheck the touched routes and both languages. For a version change, keep `site-data.releases`, `versions/index.json`, standalone `versions/*.html`, and original `versions/*.md` in agreement.
 3. Browser-check desktop/mobile entry load, search, dialogs, navigation, image loading, PNG export, keyboard and deep-link behavior. **Do not claim browser tests passed if only source checks were run.**
 4. Do not merge an old optimization branch wholesale into `main`. Port only reviewed changes compatible with the current single-HTML contract and preserve existing working content.
