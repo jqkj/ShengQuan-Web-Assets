@@ -48,4 +48,18 @@ assert.ok(listing.includes('id="chaos"'),'Missing Chaos directory anchor');
 const flat=JSON.parse(read('assets/ck3-ui/manifest.json'));
 assert.equal(flat.images.length,12,'Expected twelve flat UI PNGs');
 for(const item of flat.images)assert.ok(fs.existsSync(path.join(root,'assets/ck3-ui',item.png)),'Missing flat UI image '+item.png);
-console.log('PASS: 35 standalone guides, valid internal anchors and HTML links, 3 release pages, 11 macro entries, 6 colored and 12 flat PNGs');
+const standaloneFiles=[
+ ...fs.readdirSync(here).filter(f=>f.endsWith('.html')).map(f=>path.join('topics',f)),
+ ...fs.readdirSync(path.join(root,'versions')).filter(f=>f.endsWith('.html')).map(f=>path.join('versions',f))
+];
+assert.equal(standaloneFiles.length,45,'Expected 45 standalone HTML pages (37 topics + 8 versions)');
+for(const rel of standaloneFiles){
+ const html=read(rel);
+ const mainMatch=html.match(/<main\b([^>]*)>/);
+ assert.ok(mainMatch,'Missing <main> element: '+rel);
+ assert.match(mainMatch[1],/\btabindex=["']-1["']/,'Missing tabindex="-1" on <main>: '+rel);
+ const idMatch=mainMatch[1].match(/\bid=["']([^"']+)["']/);
+ assert.ok(idMatch,'Missing id on <main>: '+rel);
+ assert.ok(html.includes('href="#'+idMatch[1]+'"'),'Skip link does not target <main> id in '+rel);
+}
+console.log('PASS: 35 standalone guides, 45 focusable <main> landmarks, valid internal anchors and HTML links, 3 release pages, 11 macro entries, 6 colored and 12 flat PNGs');

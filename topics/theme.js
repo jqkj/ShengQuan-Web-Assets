@@ -164,7 +164,21 @@ function glossary(){
   const path=document.createElement("code");path.textContent=item.source;cap.append(path);figure.append(cap);references[item.group].append(figure);
  });
 }
-articlePanel();annotateValues();directory();glossary();
+function ensureSkipTarget(){
+ const skip=document.querySelector("a.skip[href^=\"#\"]");
+ const id=skip?skip.getAttribute("href").slice(1):"";
+ const target=(id&&document.getElementById(id))||document.querySelector("main");
+ if(!target)return;
+ if(!target.hasAttribute("tabindex"))target.setAttribute("tabindex","-1");
+ if(skip){
+  skip.addEventListener("click",event=>{
+   event.preventDefault();
+   target.scrollIntoView();
+   target.focus({preventScroll:true});
+  });
+ }
+}
+ensureSkipTarget();articlePanel();annotateValues();directory();glossary();
 const progress=document.querySelector(".progress");let scheduled=false;
 function onScroll(){if(progress){const limit=document.documentElement.scrollHeight-innerHeight;progress.style.width=(limit>0?Math.min(100,window.scrollY/limit*100):0).toFixed(2)+"%"}scheduled=false;}
 addEventListener("scroll",()=>{if(!scheduled){scheduled=true;requestAnimationFrame(onScroll)}},{passive:true});onScroll();
