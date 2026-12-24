@@ -37,7 +37,9 @@ assert.ok(html.includes("resources:renderMuseGlossary")&&html.includes("compendi
 assert.ok(html.includes('async function exportIconPngOnDemand'),'Missing PNG export function');
 assert.ok(html.includes('SQ_COLOR_PNG=')&&html.includes('SQ_PIETY_PNG=')&&html.includes('SQ_FLAT_PNG='),'Missing GitHub resource-image maps');
 assert.ok(html.includes('SQ_RESOURCE_CATALOG=')&&html.includes('muse-guide-search'),'Missing glossary or guide search');
-assert.ok(html.includes('muse-guide-grid article :is(a,button[data-nav])'),'Hash-button rendering CSS missing');
+assert.ok(html.includes('.muse-guide-grid h3 a:after'),'Native stretched-link compendium CSS missing');
+assert.ok(!html.includes('convertInternalNav'),'convertInternalNav must be removed in favor of native hash anchors');
+assert.ok(!html.includes('button[data-nav]'),'button[data-nav] selectors must be removed in favor of native hash anchors');
 const codeStart=html.lastIndexOf('<script>');
 const codeEnd=html.lastIndexOf('</script>');
 assert.ok(codeStart>=0&&codeEnd>codeStart,'Main JS missing');
